@@ -135,11 +135,11 @@ Instrucciones para la tarea programada que corre todos los días a la 01:13 (hor
 ## Disparadores conocidos
 Mantené esta lista al día en cada corrida que cambie algo: sacá los cumplidos y agregá los nuevos que aparezcan. Fechas en hora argentina.
 
-- **12/12/2026** — Final del Clausura 2026 (Estadio Único).
-  - Si la gana Boca, Rosario Central, Argentinos Juniors o Independiente Rivadavia, Gimnasia pasa al repechaje de la Copa Libertadores 2027 en lugar de la Sudamericana. En ese caso:
+- **12/12/2026** — Final del Clausura 2026 (Estadio Único): River Plate vs Rosario Central. En semis, Central le ganó 2-0 a Boca y River 6-1 a Independiente (Infobae y La Nación, 6 y 7/12/2026: https://www.infobae.com/deportes/2026/12/06/boca-juniors-jugara-con-rosario-central-por-la-otra-semifinal-del-torneo-clausura-hora-tv-y-formaciones/, https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-boca-en-vivo-nid06122026/).
+  - Si la gana Rosario Central, Gimnasia pasa al repechaje de la Copa Libertadores 2027 en lugar de la Sudamericana. En ese caso:
     - Agregá la competición `lib` ("Copa Libertadores") en `gelp` con las fechas de la fase previa (calendario CONMEBOL 2027).
     - Sacá los partidos de la Sudamericana y su entrada de `sin_fecha`. Si queda eliminado en la fase 3 de la Libertadores, pasa a la Sudamericana: anotalo en una nota.
-  - Si la gana otro, Gimnasia sigue en la Sudamericana.
+  - Si la gana River, Gimnasia sigue en la Sudamericana.
   - En los dos casos, borrá la nota de febrero de `gelp` que dice "Puede cambiar a Libertadores".
 - **Sorteo del fixture de la LPF 2027** (fecha a anunciar, probablemente diciembre): rivales, orden y localías de los dos clubes. Ver la regla de Liga.
 - **Sede y horario de la Recopa** (Estudiantes vs Rosario Central, 10/1/2027; sede candidata: Estadio Único, sin oficializar). Según El Día (3/12/2026), Rosario Central y Seguridad se oponen a jugar el 10/1 en el Único, que podría pasar a Avellaneda u otra cancha; los partidos del 13/1 y el 16/1 se jugarían casi seguro en el Único. Hasta que lo oficialice AFA o lo confirme otro medio grande, no cambies el estadio cargado: https://www.eldia.com/deportes/como-se-jugara-la-recopa-de-campeones-entre-estudiantes-boca-y-rosario-central-deportes_1796343410
