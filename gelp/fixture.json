@@ -1,7 +1,7 @@
 {
  "_ayuda": "Editá solo este archivo para actualizar el fixture. anio: año de la temporada (arma el calendario). condicion: local | visitante | neutral | a_definir. estado: pendiente | confirmado | terminado (terminado = ya se jugó; se pone al cargar el resultado). hora: \"HH:MM\" (hora argentina), solo si está confirmada; si no, no se pone. estadio: \"Nombre corto, Ciudad\" (ej. \"El Bosque, La Plata\"; tiene que entrar en una línea en el celular). nota: referencia interna, no se muestra en la página. alternativo: true si el partido reemplaza a otro (no suma al conteo). resultado (solo en partidos terminados): {\"goles_favor\": goles de Gimnasia, \"goles_contra\": goles del rival, \"penales\": \"4-3\" opcional (Gimnasia primero), \"tipo\": victoria | derrota | empate opcional; si falta se calcula por los goles}. sin_fecha: competiciones que todavía no tienen fecha definida (\"Todavía sin fecha\"); cada entrada se oculta sola cuando su competición tiene algún partido confirmado o terminado, y la sección desaparece cuando no queda ninguna. posiciones: una línea por cada tabla o instancia en la que está el club (sección \"Posiciones\"; sin entradas no aparece). Tabla: {\"comp\", \"etiqueta\" (Torneo Apertura, Torneo Clausura, Tabla Anual, Copa Triangular, Copa Internacional, Copa Nacional), \"pos\", \"de\" (cantidad de equipos), \"pts\", \"pj\"}. Eliminación directa: {\"comp\", \"etiqueta\" opcional, \"instancia\" (16avos, Octavos…), \"estado\": en_carrera | eliminado | campeon}. Una línea lleva pos o instancia, no las dos; sin ninguna de las dos se muestra \"Sin definir\" (la competición todavía no arrancó para el club). chance_victoria: entero de 0 a 100, chance de victoria del club según las cuotas previas; solo en partidos sin resultado; sin el campo, la card \"Próximo partido\" dice \"Sin definir\". detalle (opcional): tercer renglón de la línea. Liga, torneo: \"Clasificando a los Playoffs\" (16 primeros) o \"A X puntos de clasificar a los Playoffs\"; Liga, anual: \"Clasificando a Libertadores <año+1>\", \"Clasificando a Sudamericana <año+1>\" o \"A X puntos de clasificar a Sudamericana\"; copas: \"En fase de grupos\", \"En 32avos de final\"…, \"Eliminado en …\" o \"Campeón\". Formatos completos en tools/actualizar.md. temporada (mapa del año): tramos con tipo oficial | borrador (con fecha) | pendiente (sin días fijados) y etiqueta corta opcional (Apertura, Clausura, Grupos; sin etiqueta se ven las fechas); solo fases ya aseguradas; competición sin fecha: \"tramos\": []. ronda: a qué fecha o instancia pertenece el partido (\"Fecha 3\", \"Octavos de final\"); se ve en la card debajo de la competición.",
  "anio": 2027,
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-11",
  "competiciones": [
   {
    "id": "liga",
@@ -21,7 +21,7 @@
    "hasta": "2027-01-24",
    "estado": "pendiente",
    "alternativo": false,
-   "nota": "Fecha 1 del Apertura (viernes a domingo). Días del borrador AFA.",
+   "nota": "Fecha 1 del Apertura (viernes a domingo). La Liga confirmó (10/12/2026) que el Apertura arranca el fin de semana del 24/1.",
    "fecha": "2027-01-22",
    "comp": "liga",
    "ronda": "Fecha 1",
@@ -30,11 +30,11 @@
    "condicion": "a_definir"
   },
   {
-   "hasta": "2027-01-28",
+   "hasta": "2027-01-31",
    "estado": "pendiente",
    "alternativo": false,
-   "nota": "Fecha 2 del Apertura (martes a jueves). Días del borrador AFA.",
-   "fecha": "2027-01-26",
+   "nota": "Fecha 2 del Apertura (viernes a domingo). La Liga confirmó (10/12/2026) que el Apertura arranca el fin de semana del 24/1 y que no habrá fechas entre semana: ventana estimada, a la espera del sorteo del 22/12.",
+   "fecha": "2027-01-29",
    "comp": "liga",
    "ronda": "Fecha 2",
    "rival": "A sortear",
@@ -42,11 +42,11 @@
    "condicion": "a_definir"
   },
   {
-   "hasta": "2027-01-31",
+   "hasta": "2027-02-07",
    "estado": "pendiente",
    "alternativo": false,
-   "nota": "Fecha 3 del Apertura (viernes a domingo). Días del borrador AFA.",
-   "fecha": "2027-01-29",
+   "nota": "Fecha 3 del Apertura (viernes a domingo). La Liga confirmó (10/12/2026) que el Apertura arranca el fin de semana del 24/1 y que no habrá fechas entre semana: ventana estimada, a la espera del sorteo del 22/12.",
+   "fecha": "2027-02-05",
    "comp": "liga",
    "ronda": "Fecha 3",
    "rival": "A sortear",
@@ -135,7 +135,7 @@
    "estadio": "A definir",
    "condicion": "a_definir",
    "estado": "pendiente",
-   "nota": "Fixture de la LPF 2027 sin sortear. El borrador de la AFA ubica la fecha 1 del 22 al 24/1 (ventana tentativa en el calendario)."
+   "nota": "Fixture del Apertura 2027 sin sortear: se sortea el 22/12/2026 (Liga Profesional). El torneo arranca el fin de semana del 24/1 (ventana en el calendario)."
   },
   {
    "fecha_texto": "Sin fecha",
@@ -194,7 +194,7 @@
   {
    "mes": 2,
    "comp": "liga",
-   "texto": "Apertura, fechas 4 a 15: se reparten entre febrero y mediados de mayo. Días, rivales y estadios pendientes."
+   "texto": "Apertura, fechas 4 a 15: una por fin de semana (no habrá fechas entre semana) hasta mediados de mayo. Rivales, días y estadios, con el sorteo del 22/12."
   },
   {
    "mes": 3,
@@ -219,7 +219,7 @@
   {
    "mes": 6,
    "comp": "liga",
-   "texto": "Playoffs del Apertura hasta los primeros días de junio; el receso arranca la segunda semana."
+   "texto": "Playoffs del Apertura: el torneo termina el fin de semana del 6/6. Después, receso hasta julio."
   },
   {
    "mes": 6,
@@ -234,7 +234,7 @@
   {
    "mes": 7,
    "comp": "liga",
-   "texto": "Vuelta de la Liga con el Clausura: fecha de inicio pendiente."
+   "texto": "Vuelta de la Liga: el Clausura arranca el fin de semana del 4/7."
   },
   {
    "mes": 8,
@@ -259,7 +259,7 @@
   {
    "mes": 12,
    "comp": "liga",
-   "texto": "Semifinales y final del Clausura en las primeras semanas de diciembre."
+   "texto": "Playoffs del Clausura: el torneo termina el fin de semana del 12/12."
   }
  ],
  "temporada": [
@@ -268,17 +268,17 @@
    "tramos": [
     {
      "desde": "01-22",
-     "hasta": "01-31",
+     "hasta": "02-07",
      "tipo": "borrador"
     },
     {
-     "desde": "02-01",
+     "desde": "02-08",
      "hasta": "05-14",
      "tipo": "pendiente",
      "etiqueta": "Apertura"
     },
     {
-     "desde": "07-01",
+     "desde": "07-02",
      "hasta": "11-25",
      "tipo": "pendiente",
      "etiqueta": "Clausura"
