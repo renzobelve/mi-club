@@ -1,7 +1,7 @@
 {
  "_ayuda": "Editá solo este archivo para actualizar el fixture. anio: año de la temporada (arma el calendario). condicion: local | visitante | neutral | a_definir. estado: pendiente | confirmado | terminado (terminado = ya se jugó; se pone al cargar el resultado). hora: \"HH:MM\" (hora argentina), solo si está confirmada; si no, no se pone. estadio: \"Nombre corto, Ciudad\" (ej. \"El Bosque, La Plata\"; tiene que entrar en una línea en el celular). nota: referencia interna, no se muestra en la página. alternativo: true si el partido reemplaza a otro (no suma al conteo). resultado (solo en partidos terminados): {\"goles_favor\": goles de Gimnasia, \"goles_contra\": goles del rival, \"penales\": \"4-3\" opcional (Gimnasia primero), \"tipo\": victoria | derrota | empate opcional; si falta se calcula por los goles}. sin_fecha: competiciones que todavía no tienen fecha definida (\"Todavía sin fecha\"); cada entrada se oculta sola cuando su competición tiene algún partido confirmado o terminado, y la sección desaparece cuando no queda ninguna. posiciones: una línea por cada tabla o instancia en la que está el club (sección \"Posiciones\"; sin entradas no aparece). Tabla: {\"comp\", \"etiqueta\" (Torneo Apertura, Torneo Clausura, Tabla Anual, Copa Triangular, Copa Internacional, Copa Nacional), \"pos\", \"de\" (cantidad de equipos), \"pts\", \"pj\"}. Eliminación directa: {\"comp\", \"etiqueta\" opcional, \"instancia\" (16avos, Octavos…), \"estado\": en_carrera | eliminado | campeon}. Una línea lleva pos o instancia, no las dos; sin ninguna de las dos se muestra \"Sin definir\" (la competición todavía no arrancó para el club). chance_victoria: entero de 0 a 100, chance de victoria del club según las cuotas previas; solo en partidos sin resultado; sin el campo, la card \"Próximo partido\" dice \"Sin definir\". detalle (opcional): tercer renglón de la línea. Liga, torneo: \"Clasificando a los Playoffs\" (16 primeros) o \"A X puntos de clasificar a los Playoffs\"; Liga, anual: \"Clasificando a Libertadores <año+1>\", \"Clasificando a Sudamericana <año+1>\" o \"A X puntos de clasificar a Sudamericana\"; copas: \"En fase de grupos\", \"En 32avos de final\"…, \"Eliminado en …\" o \"Campeón\". Formatos completos en tools/actualizar.md. temporada (mapa del año): tramos con tipo oficial | borrador (con fecha) | pendiente (sin días fijados) y etiqueta corta opcional (Apertura, Clausura, Grupos; sin etiqueta se ven las fechas); solo fases ya aseguradas; competición sin fecha: \"tramos\": []. ronda: a qué fecha o instancia pertenece el partido (\"Fecha 3\", \"Octavos de final\"); se ve en la card debajo de la competición.",
  "anio": 2027,
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-23",
  "competiciones": [
   {
    "id": "liga",
@@ -21,37 +21,121 @@
    "hasta": "2027-01-24",
    "estado": "pendiente",
    "alternativo": false,
-   "nota": "Fecha 1 del Apertura (viernes a domingo). La Liga confirmó (10/12/2026) que el Apertura arranca el fin de semana del 24/1.",
+   "nota": "Fecha 1 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 24/1. Día, horario y estadio, con la programación de la fecha.",
    "fecha": "2027-01-22",
    "comp": "liga",
    "ronda": "Fecha 1",
-   "rival": "A sortear",
+   "rival": "River Plate",
    "estadio": "A definir",
-   "condicion": "a_definir"
+   "condicion": "visitante"
   },
   {
    "hasta": "2027-01-31",
    "estado": "pendiente",
    "alternativo": false,
-   "nota": "Fecha 2 del Apertura (viernes a domingo). La Liga confirmó (10/12/2026) que el Apertura arranca el fin de semana del 24/1 y que no habrá fechas entre semana: ventana estimada, a la espera del sorteo del 22/12.",
+   "nota": "Fecha 2 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 31/1. Día, horario y estadio, con la programación de la fecha.",
    "fecha": "2027-01-29",
    "comp": "liga",
    "ronda": "Fecha 2",
-   "rival": "A sortear",
+   "rival": "Racing Club",
    "estadio": "A definir",
-   "condicion": "a_definir"
+   "condicion": "local"
   },
   {
    "hasta": "2027-02-07",
    "estado": "pendiente",
    "alternativo": false,
-   "nota": "Fecha 3 del Apertura (viernes a domingo). La Liga confirmó (10/12/2026) que el Apertura arranca el fin de semana del 24/1 y que no habrá fechas entre semana: ventana estimada, a la espera del sorteo del 22/12.",
+   "nota": "Fecha 3 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 7/2. Día, horario y estadio, con la programación de la fecha.",
    "fecha": "2027-02-05",
    "comp": "liga",
    "ronda": "Fecha 3",
-   "rival": "A sortear",
+   "rival": "Argentinos Juniors",
    "estadio": "A definir",
-   "condicion": "a_definir"
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-02-14",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 4 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 14/2. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-02-12",
+   "comp": "liga",
+   "ronda": "Fecha 4",
+   "rival": "Tigre",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-02-21",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 5 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 21/2. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-02-19",
+   "comp": "liga",
+   "ronda": "Fecha 5",
+   "rival": "Gimnasia Mendoza",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-02-28",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 6 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 28/2. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-02-26",
+   "comp": "liga",
+   "ronda": "Fecha 6",
+   "rival": "Godoy Cruz",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-03-07",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 7 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 7/3. Día, horario y estadio, con la programación de la fecha. Clásico platense. El Día (23/12) dice que es en el Bosque (a confirmar).",
+   "fecha": "2027-03-05",
+   "comp": "liga",
+   "ronda": "Fecha 7",
+   "rival": "Estudiantes LP",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-03-14",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 8 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 14/3. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-03-12",
+   "comp": "liga",
+   "ronda": "Fecha 8",
+   "rival": "Belgrano",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-03-21",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 9 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 21/3. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-03-19",
+   "comp": "liga",
+   "ronda": "Fecha 9",
+   "rival": "San Lorenzo",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-04-04",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 10 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 4/4. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-04-02",
+   "comp": "liga",
+   "ronda": "Fecha 10",
+   "rival": "Barracas Central",
+   "estadio": "A definir",
+   "condicion": "visitante"
   },
   {
    "hasta": "2027-04-08",
@@ -66,6 +150,18 @@
    "condicion": "a_definir"
   },
   {
+   "hasta": "2027-04-11",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 11 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 11/4. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-04-09",
+   "comp": "liga",
+   "ronda": "Fecha 11",
+   "rival": "Defensa y Justicia",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
    "hasta": "2027-04-15",
    "estado": "pendiente",
    "alternativo": false,
@@ -76,6 +172,30 @@
    "rival": "A sortear (17/3)",
    "estadio": "A definir",
    "condicion": "a_definir"
+  },
+  {
+   "hasta": "2027-04-18",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 12 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 18/4. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-04-16",
+   "comp": "liga",
+   "ronda": "Fecha 12",
+   "rival": "Central Córdoba",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-04-25",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 13 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 25/4. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-04-23",
+   "comp": "liga",
+   "ronda": "Fecha 13",
+   "rival": "Newell's",
+   "estadio": "A definir",
+   "condicion": "local"
   },
   {
    "hasta": "2027-04-29",
@@ -90,6 +210,18 @@
    "condicion": "a_definir"
   },
   {
+   "hasta": "2027-05-02",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 14 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 2/5. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-04-30",
+   "comp": "liga",
+   "ronda": "Fecha 14",
+   "rival": "Lanús",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
    "hasta": "2027-05-06",
    "estado": "pendiente",
    "alternativo": false,
@@ -100,6 +232,18 @@
    "rival": "A sortear (17/3)",
    "estadio": "A definir",
    "condicion": "a_definir"
+  },
+  {
+   "hasta": "2027-05-09",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 15 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 9/5. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-05-07",
+   "comp": "liga",
+   "ronda": "Fecha 15",
+   "rival": "Unión",
+   "estadio": "A definir",
+   "condicion": "local"
   },
   {
    "hasta": "2027-05-20",
@@ -124,6 +268,186 @@
    "rival": "A sortear (17/3)",
    "estadio": "A definir",
    "condicion": "a_definir"
+  },
+  {
+   "hasta": "2027-07-04",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 1 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 4/7. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-07-02",
+   "comp": "liga",
+   "ronda": "Fecha 1",
+   "rival": "Boca Juniors",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-07-11",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 2 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 11/7. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-07-09",
+   "comp": "liga",
+   "ronda": "Fecha 2",
+   "rival": "Independiente",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-07-18",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 3 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 18/7. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-07-16",
+   "comp": "liga",
+   "ronda": "Fecha 3",
+   "rival": "Platense",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-07-25",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 4 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 25/7. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-07-23",
+   "comp": "liga",
+   "ronda": "Fecha 4",
+   "rival": "Vélez Sarsfield",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-08-01",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 5 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 1/8. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-07-30",
+   "comp": "liga",
+   "ronda": "Fecha 5",
+   "rival": "Independiente Rivadavia",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-08-15",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 6 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 15/8. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-08-13",
+   "comp": "liga",
+   "ronda": "Fecha 6",
+   "rival": "Deportivo Madryn",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-08-22",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 7 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 22/8. Día, horario y estadio, con la programación de la fecha. Clásico platense.",
+   "fecha": "2027-08-20",
+   "comp": "liga",
+   "ronda": "Fecha 7",
+   "rival": "Estudiantes LP",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-08-29",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 8 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 29/8. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-08-27",
+   "comp": "liga",
+   "ronda": "Fecha 8",
+   "rival": "Talleres",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-09-05",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 9 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 5/9. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-09-03",
+   "comp": "liga",
+   "ronda": "Fecha 9",
+   "rival": "Huracán",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-09-12",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 10 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 12/9. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-09-10",
+   "comp": "liga",
+   "ronda": "Fecha 10",
+   "rival": "Deportivo Riestra",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-09-19",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 11 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 19/9. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-09-17",
+   "comp": "liga",
+   "ronda": "Fecha 11",
+   "rival": "Sarmiento",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-10-10",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 12 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 10/10. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-10-08",
+   "comp": "liga",
+   "ronda": "Fecha 12",
+   "rival": "Atlético Tucumán",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-10-17",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 13 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 17/10. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-10-15",
+   "comp": "liga",
+   "ronda": "Fecha 13",
+   "rival": "Rosario Central",
+   "estadio": "A definir",
+   "condicion": "visitante"
+  },
+  {
+   "hasta": "2027-10-31",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 14 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 31/10. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-10-29",
+   "comp": "liga",
+   "ronda": "Fecha 14",
+   "rival": "Banfield",
+   "estadio": "A definir",
+   "condicion": "local"
+  },
+  {
+   "hasta": "2027-11-07",
+   "estado": "pendiente",
+   "alternativo": false,
+   "nota": "Fecha 15 del Clausura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 7/11. Día, horario y estadio, con la programación de la fecha.",
+   "fecha": "2027-11-05",
+   "comp": "liga",
+   "ronda": "Fecha 15",
+   "rival": "Instituto",
+   "estadio": "A definir",
+   "condicion": "visitante"
   }
  ],
  "sin_fecha": [
@@ -131,11 +455,11 @@
    "fecha_texto": "Sin fecha",
    "instancia": "Fecha 1",
    "comp": "liga",
-   "rival": "A sortear",
+   "rival": "River Plate",
    "estadio": "A definir",
-   "condicion": "a_definir",
+   "condicion": "visitante",
    "estado": "pendiente",
-   "nota": "Fixture del Apertura 2027 sin sortear: se sortea el 22/12/2026 (Liga Profesional). El torneo arranca el fin de semana del 24/1 (ventana en el calendario)."
+   "nota": "Fixture sorteado el 22/12/2026 (Liga Profesional): debuta con River Plate de visitante el fin de semana del 24/1. Falta la programación: día, horario y estadio."
   },
   {
    "fecha_texto": "Sin fecha",
@@ -151,11 +475,11 @@
    "fecha_texto": "Sin fecha",
    "instancia": "32avos",
    "comp": "ca",
-   "rival": "A sortear",
+   "rival": "Excursionistas",
    "estadio": "Cancha neutral a definir",
    "condicion": "neutral",
    "estado": "pendiente",
-   "nota": "El borrador de la AFA no le asigna fechas; podría jugarse en el receso de mitad de año (en evaluación)."
+   "nota": "Sorteo del 22/12/2026 (El Día y La Nación): 32avos con Excursionistas, en cancha neutral. Todavía sin fecha ni sede."
   }
  ],
  "posiciones": [
@@ -187,9 +511,9 @@
  },
  "notas": [
   {
-   "mes": 2,
+   "mes": 1,
    "comp": "liga",
-   "texto": "Apertura, fechas 4 a 15: una por fin de semana (no habrá fechas entre semana) hasta mediados de mayo. Rivales, días y estadios, con el sorteo del 22/12."
+   "texto": "Fixture 2027 sorteado: días, horarios y estadios salen con la programación de cada fecha."
   },
   {
    "mes": 3,
@@ -197,19 +521,9 @@
    "texto": "17/3: sorteo de grupos de la Sudamericana. Ahí se definen rivales, estadios y localías."
   },
   {
-   "mes": 3,
-   "comp": "liga",
-   "texto": "Apertura en curso: días, rivales y estadios pendientes."
-  },
-  {
-   "mes": 4,
-   "comp": "liga",
-   "texto": "Apertura en curso: días, rivales y estadios pendientes."
-  },
-  {
    "mes": 5,
    "comp": "liga",
-   "texto": "Cierre del Apertura y playoffs desde mediados de mayo (pasan los 16 primeros). Días pendientes."
+   "texto": "La fase regular del Apertura termina el fin de semana del 9/5; después, playoffs (pasan los 16 primeros)."
   },
   {
    "mes": 6,
@@ -232,24 +546,9 @@
    "texto": "Vuelta de la Liga: el Clausura arranca el fin de semana del 4/7."
   },
   {
-   "mes": 8,
-   "comp": "liga",
-   "texto": "Clausura, fechas 16 a 30: días, rivales y estadios pendientes."
-  },
-  {
-   "mes": 9,
-   "comp": "liga",
-   "texto": "Clausura en curso: días, rivales y estadios pendientes."
-  },
-  {
-   "mes": 10,
-   "comp": "liga",
-   "texto": "Clausura en curso: días, rivales y estadios pendientes."
-  },
-  {
    "mes": 11,
    "comp": "liga",
-   "texto": "Fin de la fase regular del Clausura y playoffs desde fines de noviembre."
+   "texto": "La fase regular del Clausura termina el fin de semana del 7/11; después, playoffs (pasan los 16 primeros)."
   },
   {
    "mes": 12,
@@ -263,19 +562,14 @@
    "tramos": [
     {
      "desde": "01-22",
-     "hasta": "02-07",
-     "tipo": "borrador"
-    },
-    {
-     "desde": "02-08",
-     "hasta": "05-14",
-     "tipo": "pendiente",
+     "hasta": "05-09",
+     "tipo": "oficial",
      "etiqueta": "Apertura"
     },
     {
      "desde": "07-02",
-     "hasta": "11-25",
-     "tipo": "pendiente",
+     "hasta": "11-07",
+     "tipo": "oficial",
      "etiqueta": "Clausura"
     }
    ]
