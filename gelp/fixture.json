@@ -1,7 +1,7 @@
 {
  "_ayuda": "Editá solo este archivo para actualizar el fixture. anio: año de la temporada (arma el calendario). condicion: local | visitante | neutral | a_definir. estado: pendiente | confirmado | terminado (terminado = ya se jugó; se pone al cargar el resultado). hora: \"HH:MM\" (hora argentina), solo si está confirmada; si no, no se pone. estadio: \"Nombre corto, Ciudad\" (ej. \"El Bosque, La Plata\"; tiene que entrar en una línea en el celular). nota: referencia interna, no se muestra en la página. alternativo: true si el partido reemplaza a otro (no suma al conteo). resultado (solo en partidos terminados): {\"goles_favor\": goles de Gimnasia, \"goles_contra\": goles del rival, \"penales\": \"4-3\" opcional (Gimnasia primero), \"tipo\": victoria | derrota | empate opcional; si falta se calcula por los goles}. sin_fecha: competiciones que todavía no tienen fecha definida (\"Todavía sin fecha\"); cada entrada se oculta sola cuando su competición tiene algún partido confirmado o terminado, y la sección desaparece cuando no queda ninguna. posiciones: una línea por cada tabla o instancia en la que está el club (sección \"Posiciones\"; sin entradas no aparece). Tabla: {\"comp\", \"etiqueta\" (Torneo Apertura, Torneo Clausura, Tabla Anual, Copa Triangular, Copa Internacional, Copa Nacional), \"pos\", \"de\" (cantidad de equipos), \"pts\", \"pj\"}. Eliminación directa: {\"comp\", \"etiqueta\" opcional, \"instancia\" (16avos, Octavos…), \"estado\": en_carrera | eliminado | campeon}. Una línea lleva pos o instancia, no las dos; sin ninguna de las dos se muestra \"Sin definir\" (la competición todavía no arrancó para el club). chance_victoria: entero de 0 a 100, chance de victoria del club según las cuotas previas; solo en partidos sin resultado; sin el campo, la card \"Próximo partido\" dice \"Sin definir\". detalle (opcional): tercer renglón de la línea. Liga, torneo: \"Clasificando a los Playoffs\" (16 primeros) o \"A X puntos de clasificar a los Playoffs\"; Liga, anual: \"Clasificando a Libertadores <año+1>\", \"Clasificando a Sudamericana <año+1>\" o \"A X puntos de clasificar a Sudamericana\"; copas: \"En fase de grupos\", \"En 32avos de final\"…, \"Eliminado en …\" o \"Campeón\". Formatos completos en tools/actualizar.md. temporada (mapa del año): tramos con tipo oficial | borrador (con fecha) | pendiente (sin días fijados) y etiqueta corta opcional (Apertura, Clausura, Grupos; sin etiqueta se ven las fechas); solo fases ya aseguradas; competición sin fecha: \"tramos\": []. ronda: a qué fecha o instancia pertenece el partido (\"Fecha 3\", \"Octavos de final\"); se ve en la card debajo de la competición.",
  "anio": 2027,
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-30",
  "competiciones": [
   {
    "id": "liga",
@@ -21,12 +21,12 @@
    "hasta": "2027-01-24",
    "estado": "pendiente",
    "alternativo": false,
-   "nota": "Fecha 1 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 24/1. Día, horario y estadio, con la programación de la fecha.",
+   "nota": "Fecha 1 del Apertura (viernes a domingo). Fixture oficial de la Liga (22/12/2026): fin de semana del domingo 24/1. Estadio según La Nación y El Día, 23/12. Día y horario, con la programación de la fecha.",
    "fecha": "2027-01-22",
    "comp": "liga",
    "ronda": "Fecha 1",
    "rival": "River Plate",
-   "estadio": "A definir",
+   "estadio": "Monumental, Buenos Aires",
    "condicion": "visitante"
   },
   {
@@ -456,10 +456,10 @@
    "instancia": "Fecha 1",
    "comp": "liga",
    "rival": "River Plate",
-   "estadio": "A definir",
+   "estadio": "Monumental, Buenos Aires",
    "condicion": "visitante",
    "estado": "pendiente",
-   "nota": "Fixture sorteado el 22/12/2026 (Liga Profesional): debuta con River Plate de visitante el fin de semana del 24/1. Falta la programación: día, horario y estadio."
+   "nota": "Fixture sorteado el 22/12/2026 (Liga Profesional): debuta con River Plate de visitante el fin de semana del 24/1. Estadio según La Nación y El Día, 23/12. Falta la programación: día y horario."
   },
   {
    "fecha_texto": "Sin fecha",
